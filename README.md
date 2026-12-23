@@ -206,6 +206,9 @@ Inspired by [Community Writer Programs](https://github.com/malgamves/CommunityWr
 - [Apify Creators](https://apify.com/creators) - Directory of developers behind Apify Store tools.
   > Best if your ambassador-style path is building and monetizing useful scraping/automation actors rather than hosting a formal community chapter.
 
+- [SearchApi Developer Ambassador Program](https://www.searchapi.io/ambassador-program) - Paid program for developers who publish technical content on their own channel.
+  > Best for web scraping, AI, data and search developers with a blog, YouTube channel or newsletter. Pays up to $400 per published piece, plus 50,000 free API searches a month. Applicants need fluent English and published technical work.
+
 - [Neo4j Ninjas Program](https://neo4j.com/ninjas-program/) - Recognizes graph database experts and enthusiasts shaping the Neo4j community.
   > Best for people writing blogs, presenting at conferences/meetups, leading GitHub projects, doing podcasts/livestreams, helping peers on forums, and planning regular graph-database community contributions; benefits include community featuring and travel reimbursement for Neo4j talks.
 
